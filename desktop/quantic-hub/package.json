@@ -1,0 +1,34 @@
+{
+  "name": "quantic-hub",
+  "version": "0.1.0",
+  "description": "Quantic Hub — application de bureau pour l'écosystème Quantic Sillage",
+  "main": "main.cjs",
+  "author": "Quantic Sillage",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.quanticsillage.hub",
+    "productName": "Quantic Hub",
+    "asar": true,
+    "directories": { "output": "dist" },
+    "files": ["main.cjs", "preload.cjs", "index.html", "styles.css", "package.json"],
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "artifactName": "Quantic-Hub-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Quantic Hub"
+    }
+  }
+}
