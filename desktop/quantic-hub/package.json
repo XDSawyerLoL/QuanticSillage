@@ -18,7 +18,7 @@
     "productName": "Quantic Hub",
     "asar": true,
     "directories": { "output": "dist" },
-    "files": ["main.cjs", "preload.cjs", "index.html", "styles.css", "package.json"],
+    "files": ["main.cjs", "preload.cjs", "index.html", "renderer.js", "styles.css", "package.json"],
     "win": {
       "target": [{ "target": "nsis", "arch": ["x64"] }],
       "artifactName": "Quantic-Hub-Setup-${version}.${ext}"
