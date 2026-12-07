@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:;">
+  <title>Quantic Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark"><span></span></div><div><b>QUANTIC</b><small>SILLAGE</small></div></div>
+      <div class="nav-label">ESPACE</div>
+      <button class="nav-item active" data-view="overview"><span class="nav-icon">⌂</span>Vue d’ensemble</button>
+      <div class="nav-label products-label">ÉCOSYSTÈME</div>
+      <button class="nav-item" data-view="communication"><span class="nav-icon">✉</span>Communication</button>
+      <button class="nav-item" data-view="intelligence"><span class="nav-icon">◈</span>Intelligence</button>
+      <button class="nav-item" data-view="platform"><span class="nav-icon">▦</span>Plateforme</button>
+      <div class="sidebar-bottom"><div class="local-status"><i></i><span>Application locale</span></div><small>QUANTIC HUB · 0.1.0</small></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><div><span class="eyebrow">QUANTIC SILLAGE / HUB</span><h1 id="page-title">Vue d’ensemble</h1></div><button class="site-button" data-open="https://quanticsillage.com/">Ouvrir le site <span>↗</span></button></header>
+      <section class="welcome">
+        <div class="welcome-copy"><div class="eyebrow cyan">VOTRE POINT D’ENTRÉE</div><h2>Un écosystème.<br><em>Un seul espace.</em></h2><p>Accédez aux produits Quantic depuis une application de bureau unique. Chaque service reste indépendant et s’ouvre dans votre navigateur.</p></div>
+        <div class="orb-wrap"><div class="orb"><div class="orb-core"></div><i class="orbit orbit-one"></i><i class="orbit orbit-two"></i></div><span>QUANTIC SILLAGE</span></div>
+      </section>
+
+      <section class="section-head"><div><span class="eyebrow">VOS APPLICATIONS</span><h2>Accès rapides</h2></div><span class="section-note">Les destinations sont ouvertes à l’extérieur du Hub.</span></section>
+      <section class="product-grid" id="product-grid">
+        <article class="product-card featured" data-groups="platform">
+          <div class="card-top"><span class="product-symbol">⌘</span><span class="tag available">Site actif</span></div><h3>Quantic Sillage</h3><p>Le portail central de l’écosystème et de ses produits.</p><button data-open="https://quanticsillage.com/">Ouvrir Sillage <span>↗</span></button>
+        </article>
+        <article class="product-card" data-groups="communication">
+          <div class="card-top"><span class="product-symbol">✉</span><span class="tag available">Destination publiée</span></div><h3>Quantic Mail</h3><p>Messagerie indépendante, accessible via son service web actuel.</p><button data-open="https://quanticmail.onrender.com/">Ouvrir Mail <span>↗</span></button>
+        </article>
+        <article class="product-card" data-groups="communication">
+          <div class="card-top"><span class="product-symbol">◎</span><span class="tag available">Page publiée</span></div><h3>Quantic News</h3><p>Veille technologique et actualités de l’écosystème.</p><button data-open="https://quanticsillage.com/news.html">Ouvrir News <span>↗</span></button>
+        </article>
+        <article class="product-card" data-groups="communication">
+          <div class="card-top"><span class="product-symbol">⌁</span><span class="tag available">Page publiée</span></div><h3>Quantic Pulse</h3><p>La couche sociale et communautaire de Sillage.</p><button data-open="https://quanticsillage.com/pulse.html">Ouvrir Pulse <span>↗</span></button>
+        </article>
+        <article class="product-card" data-groups="intelligence">
+          <div class="card-top"><span class="product-symbol">◉</span><span class="tag info">Présentation</span></div><h3>Quantic Vision</h3><p>Présentation du produit d’analyse et de prospective.</p><button data-open="https://quanticsillage.com/solutions.html#providence">Découvrir Vision <span>↗</span></button>
+        </article>
+        <article class="product-card" data-groups="platform">
+          <div class="card-top"><span class="product-symbol">▤</span><span class="tag info">Projet publié</span></div><h3>Quantic Glide</h3><p>Projet navigateur. Le dépôt source reste la référence disponible.</p><button data-open="https://github.com/XDSawyerLoL/Quantic-Browser">Voir Glide <span>↗</span></button>
+        </article>
+        <article class="product-card" data-groups="platform">
+          <div class="card-top"><span class="product-symbol">▦</span><span class="tag info">Préversion Linux</span></div><h3>Quantic OS</h3><p>Système Fedora KDE. Cette version n’est pas un installateur Windows.</p><button data-open="https://github.com/XDSawyerLoL/QUANTIC-OS">Voir Quantic OS <span>↗</span></button>
+        </article>
+        <article class="product-card muted" data-groups="platform">
+          <div class="card-top"><span class="product-symbol">◌</span><span class="tag pending">Accès suspendu</span></div><h3>Quantic ID</h3><p>L’identité transversale n’est pas activée sur le portail à ce stade.</p><button data-open="https://quanticsillage.com/identity.html">Voir le statut <span>↗</span></button>
+        </article>
+        <article class="product-card muted" data-groups="intelligence">
+          <div class="card-top"><span class="product-symbol">◇</span><span class="tag pending">Non publié</span></div><h3>Quantic Pay</h3><p>Aucune destination publique vérifiée : module non connectable dans cette version.</p><button class="disabled" disabled>Indisponible</button>
+        </article>
+      </section>
+      <footer><span>QUANTIC HUB</span><span>Les modules affichés reflètent les destinations actuellement vérifiées dans le dépôt Sillage.</span></footer>
+    </main>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
