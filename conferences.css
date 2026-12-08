@@ -1,0 +1,46 @@
+/* Quantic Sillage — Conferences */
+.conference-hero{overflow:hidden;background:radial-gradient(ellipse at 82% 45%,rgba(38,151,190,.18),transparent 38%),linear-gradient(120deg,#061827,#0a2437 65%,#071725);color:#f5f8fb;padding:94px 0 86px}
+.conference-hero .eyebrow,.conference-hero .conference-proof{color:#a8c9d8}
+.conference-hero h1{font-size:clamp(2.8rem,6vw,5.25rem);line-height:1.02;letter-spacing:-.055em;margin:20px 0}
+.conference-hero h1 .accent{color:#69c8e8}
+.conference-hero p{max-width:640px;color:#c1d0da;font-size:1.12rem;line-height:1.75}
+.conference-hero .btn:not(.primary){border-color:rgba(255,255,255,.25);color:#fff}
+.conference-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+.conference-proof{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:30px;font-size:.78rem;letter-spacing:.04em}
+.conference-proof i{width:4px;height:4px;border-radius:50%;background:#65c7e6}
+.conference-visual{min-height:440px;position:relative;overflow:hidden;border:1px solid rgba(126,204,230,.24);border-radius:8px;background:linear-gradient(145deg,#102d43,#061521 72%);display:flex;align-items:center;justify-content:center;box-shadow:0 28px 80px rgba(0,0,0,.24)}
+.conference-visual-glow{position:absolute;width:380px;height:380px;border-radius:50%;background:rgba(39,170,213,.2);filter:blur(70px);top:10%;left:25%}
+.conference-visual-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(119,193,217,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(119,193,217,.08) 1px,transparent 1px);background-size:38px 38px;mask-image:linear-gradient(to bottom,black,transparent 92%)}
+.conference-stage{position:relative;text-align:center;padding:45px 20px;border-top:1px solid rgba(117,204,232,.5);border-bottom:1px solid rgba(117,204,232,.5);text-shadow:0 5px 25px rgba(0,0,0,.3)}
+.conference-stage span,.conference-stage small{display:block;color:#86cce3;font-size:.65rem;letter-spacing:.24em}
+.conference-stage strong{display:block;color:#f4f8fa;font-size:clamp(2.3rem,4vw,4rem);line-height:.98;letter-spacing:.06em;margin:24px 0}
+.conference-stage small{font-size:.58rem;letter-spacing:.16em}
+.conference-visual-caption{position:absolute;bottom:18px;right:20px;color:#8aa6b5;font-size:.62rem;letter-spacing:.18em}
+.conference-intro-grid,.conference-audience{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.conference-intro-grid h2,.conference-audience h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.12;letter-spacing:-.04em}
+.conference-intro-grid>p,.conference-audience>div>p{color:#667987;line-height:1.8;font-size:1.02rem;margin-top:28px}
+.conference-theme-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:42px}
+.conference-theme{background:#fff;border:1px solid #e2e9ee;border-radius:8px;padding:30px;min-height:370px;box-shadow:0 10px 28px rgba(11,37,55,.035)}
+.theme-index{font-size:.65rem;letter-spacing:.14em;color:#54899e;font-weight:700}
+.theme-symbol{font-size:2rem;color:#198bb3;margin:25px 0 12px}
+.conference-theme h3{font-size:1.55rem;line-height:1.18;letter-spacing:-.025em;margin:0 0 14px;color:#102b3e}
+.conference-theme p,.conference-theme li{font-size:.9rem;line-height:1.65;color:#647785}
+.conference-theme ul{padding-left:18px;margin:18px 0 0}
+.conference-theme li{padding:3px 0}
+.conference-format-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.conference-format-grid article{padding:28px 26px;border-left:2px solid #36a9cf;background:#f7fafb}
+.conference-format-grid article>span{font-size:.68rem;letter-spacing:.14em;color:#3289a7;font-weight:700}
+.conference-format-grid h3{font-size:1.25rem;margin:17px 0 10px;color:#102b3e}
+.conference-format-grid p{font-size:.9rem;line-height:1.7;color:#667987}
+.audience-list{border-top:1px solid #dce5ea}
+.audience-list>div{display:flex;align-items:center;gap:22px;padding:19px 0;border-bottom:1px solid #dce5ea}
+.audience-list b{font-size:.72rem;color:#3294b5;letter-spacing:.1em}
+.audience-list span{font-size:1.02rem;color:#183448}
+.conference-cta{padding-top:20px}
+.conference-cta-panel{display:flex;align-items:center;justify-content:space-between;gap:36px;padding:52px;background:linear-gradient(115deg,#071a29,#0d3046);border-radius:8px;color:#fff}
+.conference-cta-panel h2{font-size:clamp(2rem,4vw,3.3rem);line-height:1.1;letter-spacing:-.04em;margin:15px 0}
+.conference-cta-panel h2 .accent{color:#68c8e8}
+.conference-cta-panel p{max-width:650px;color:#c2d0d8;line-height:1.7}
+.conference-cta-panel .eyebrow{color:#8ac8dc}
+@media(max-width:850px){.conference-hero-grid,.conference-intro-grid,.conference-audience{grid-template-columns:1fr;gap:36px}.conference-visual{min-height:340px}.conference-format-grid{grid-template-columns:1fr}.conference-cta-panel{align-items:flex-start;flex-direction:column;padding:34px}}
+@media(max-width:600px){.conference-hero{padding:65px 0}.conference-theme-grid{grid-template-columns:1fr}.conference-theme{min-height:0;padding:24px}.conference-proof{font-size:.68rem}.conference-visual{min-height:290px}}
